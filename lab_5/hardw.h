@@ -1,3 +1,6 @@
+//Функции буферизации и обработчик прерывания UART3_IRQHandler
+
+
 uint32_t uart_rvcount(void)
 {
    return (uart_buf_wrpos - uart_buf_rdpos) & (sizeof(uart_buf) - 1);
